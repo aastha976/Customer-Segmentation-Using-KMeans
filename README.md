@@ -72,6 +72,50 @@ The project generates:
 
 ---
 
+## 📷 Project Visualizations
+
+### Gender Distribution
+
+![Gender Distribution](images/gender_distribution.png)
+
+---
+
+### Age Distribution
+
+![Age Distribution](images/age_distribution.png)
+
+---
+
+### Annual Income Distribution
+
+![Annual Income Distribution](images/income_distribution.png)
+
+---
+
+### Spending Score Distribution
+
+![Spending Score Distribution](images/spending_distribution.png)
+
+---
+
+### Annual Income vs Spending Score
+
+![Scatter Plot](images/scatter_plot.png)
+
+---
+
+### Elbow Method
+
+![Elbow Method](images/elbow_method.png)
+
+---
+
+### Final Customer Segmentation
+
+![Customer Segmentation](images/customer_segmentation.png)
+
+---
+
 ## ▶️ How to Run
 
 1. Clone the repository.
